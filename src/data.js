@@ -38,11 +38,11 @@ export const products = [
   { name: 'Jus d\'Orange', desc: 'Jus d\'orange pressé naturel et rafraîchissant', price: '350 CFA', img: '/orange.jpg', category: 'Jus naturels', popular: true },
   
   // Crèmes
-  { name: 'Crème Chocolat', desc: 'Délicieuse crème onctueuse au chocolat', price: '1 000 CFA', img: '/chocolatt.jpg', category: 'Crèmes', popular: true },
+  { name: 'Crème Chocolat', desc: 'Délicieuse crème onctueuse au chocolat', price: '1 000 CFA', img: '/creme.chocolat.jpg', category: 'Crèmes', popular: true },
   { name: 'Crème Ditakhe', desc: 'Crème onctueuse au fruit de ditakh', price: '1 000 CFA', img: '/creme.ditakhe.jpg', category: 'Crèmes', popular: false },
   { name: 'Crème Mangue', desc: 'Crème délicieuse à la mangue fraîche', price: '1 000 CFA', img: '/creme.mangue.jpg', category: 'Crèmes', popular: true },
   { name: 'Crème d\'Orange', desc: 'Crème fondante parfumée à l\'orange', price: '1 000 CFA', img: '/creme.orange.jpg', category: 'Crèmes', popular: false },
-  { name: 'Crème Fraise', desc: 'Crème douce et fruitée à la fraise', price: '1 000 CFA', img: '/fraise.jpg', category: 'Crèmes', popular: true },
+  { name: 'Crème Fraise', desc: 'Crème douce et fruitée à la fraise', price: '1 000 CFA', img: '/creme.fraise.jpg', category: 'Crèmes', popular: true },
   
   // Thiakry
   { name: 'Thiakry', desc: 'Dessert lacté avec des grains de mil fondants', price: '500 CFA', img: '/thiakry.jpg', category: 'Thiakry', popular: true },

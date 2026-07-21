@@ -18,22 +18,13 @@ const Facebook = ({ className }) => (
   </svg>
 );
 
-const LogoSVG = ({ className = "w-40 h-auto" }) => (
-  <svg viewBox="0 0 200 120" className={className} xmlns="http://www.w3.org/2000/svg">
-    <g transform="translate(100, 55)">
-      <path d="M-40,10 C-55,-15 -25,-35 -15,-15 C-5,-35 15,-35 25,-15 C35,-35 65,-15 40,10 Z" fill="none" stroke="#FFFFFF" strokeWidth="3" strokeLinejoin="round"/>
-      <rect x="-35" y="10" width="70" height="15" rx="3" fill="none" stroke="#FFFFFF" strokeWidth="3"/>
-    </g>
-    <g transform="translate(100, 95)">
-      <path d="M-60,5 L-85,-5 L-75,15 L-85,35 L-60,25 Z" fill="#FFFFFF" stroke="#FFFFFF" strokeWidth="2"/>
-      <path d="M60,5 L85,-5 L75,15 L85,35 L60,25 Z" fill="#FFFFFF" stroke="#FFFFFF" strokeWidth="2"/>
-      <path d="M-65,-10 Q0,-20 65,-10 L60,25 Q0,15 -60,25 Z" fill="#FFFFFF" stroke="#FFFFFF" strokeWidth="2"/>
-      <text x="0" y="13" fontFamily="Playfair Display, serif" fontSize="24" fontWeight="bold" textAnchor="middle">
-        <tspan fill="#1F1F1F">Delice </tspan>
-        <tspan fill="#E63B2E">Max</tspan>
-      </text>
-    </g>
-  </svg>
+const LogoSVG = ({ className = "w-40 h-auto", onClick }) => (
+  <img 
+    src="/logo.webp" 
+    alt="Delice Max Logo" 
+    className={className} 
+    onClick={onClick} 
+  />
 );
 
 import { NoiseOverlay, MagneticButton } from './ui';
@@ -64,10 +55,10 @@ const Navbar = ({ currentView, cartCount, onOpenCart }) => {
   const isDarkBg = isScrolled || currentView !== 'home';
 
   return (
-    <nav className={`fixed top-0 left-0 w-full z-50 px-6 md:px-16 text-white transition-all duration-300 ${isDarkBg ? 'bg-[#0A0A0A] py-4 border-b border-white/10 shadow-md' : 'bg-transparent py-6'}`}>
+    <nav className={`fixed top-0 left-0 w-full z-50 px-6 md:px-16 text-white transition-all duration-300 ${isDarkBg ? 'bg-[#0A0A0A] py-2 border-b border-white/10 shadow-md' : 'bg-transparent py-4'}`}>
       <div className="flex items-center justify-between">
         <div className="flex items-center">
-          <LogoSVG className="w-32 md:w-48 h-auto drop-shadow-md cursor-pointer" onClick={() => window.dispatchEvent(new CustomEvent('changeView', { detail: 'home' }))} />
+          <LogoSVG className="w-20 md:w-28 h-auto drop-shadow-md cursor-pointer" onClick={() => window.dispatchEvent(new CustomEvent('changeView', { detail: 'home' }))} />
         </div>
         <div className="hidden lg:flex items-center gap-8 font-sans text-sm">
           <a href="#accueil" onClick={(e) => { e.preventDefault(); window.dispatchEvent(new CustomEvent('changeView', { detail: 'home' })); }} className={navClass('home')}>Accueil</a>
@@ -145,10 +136,10 @@ const Hero = () => {
   }, []);
 
   return (
-    <section id="accueil" ref={heroRef} className="relative min-h-[100dvh] w-full bg-[#0a0a0a] flex items-center pt-32 pb-12 px-6 md:px-16 overflow-hidden">
+    <section id="accueil" ref={heroRef} className="relative min-h-[100dvh] w-full bg-[#0a0a0a] flex items-center pt-56 pb-12 px-6 md:px-16 overflow-hidden">
       <div className="hero-bg absolute inset-0 bg-gradient-to-r from-[#0a0a0a] via-[#0a0a0a]/80 to-transparent z-10"></div>
       <div className="hero-bg absolute inset-0 bg-[url('https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-[80%_center] md:bg-right opacity-80"></div>
-      <div className="hero-content-anim relative z-20 max-w-2xl w-full mt-4 md:mt-0">
+      <div className="hero-content-anim relative z-20 max-w-2xl w-full mt-16 md:mt-10">
         <h1 className="font-serif font-bold text-[3.5rem] md:text-7xl lg:text-[5.5rem] leading-[1.1] mb-6 hero-elem">
           <span className="text-white block">Le meilleur</span>
           <span className="text-primary block">goût.</span>
